@@ -1,0 +1,5 @@
+similarity.pkl
+env/
+similarity.pkl
+*.pkl
+__pycache__/
